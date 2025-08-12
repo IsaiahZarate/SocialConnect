@@ -1,0 +1,568 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		ED82165F2E1DEF7E004A8E8A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = ED8216402E1DEF7C004A8E8A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = ED8216472E1DEF7C004A8E8A;
+			remoteInfo = "App2-Habits-Zarate";
+		};
+		ED8216692E1DEF7E004A8E8A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = ED8216402E1DEF7C004A8E8A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = ED8216472E1DEF7C004A8E8A;
+			remoteInfo = "App2-Habits-Zarate";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		ED8216482E1DEF7C004A8E8A /* App2-Habits-Zarate.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "App2-Habits-Zarate.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		ED82165E2E1DEF7E004A8E8A /* App2-Habits-ZarateTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "App2-Habits-ZarateTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		ED8216682E1DEF7E004A8E8A /* App2-Habits-ZarateUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "App2-Habits-ZarateUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		ED8216702E1DEF7E004A8E8A /* Exceptions for "App2-Habits-Zarate" folder in "App2-Habits-Zarate" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = ED8216472E1DEF7C004A8E8A /* App2-Habits-Zarate */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		ED82164A2E1DEF7C004A8E8A /* App2-Habits-Zarate */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				ED8216702E1DEF7E004A8E8A /* Exceptions for "App2-Habits-Zarate" folder in "App2-Habits-Zarate" target */,
+			);
+			path = "App2-Habits-Zarate";
+			sourceTree = "<group>";
+		};
+		ED8216612E1DEF7E004A8E8A /* App2-Habits-ZarateTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "App2-Habits-ZarateTests";
+			sourceTree = "<group>";
+		};
+		ED82166B2E1DEF7E004A8E8A /* App2-Habits-ZarateUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "App2-Habits-ZarateUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		ED8216452E1DEF7C004A8E8A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ED82165B2E1DEF7E004A8E8A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ED8216652E1DEF7E004A8E8A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		ED82163F2E1DEF7C004A8E8A = {
+			isa = PBXGroup;
+			children = (
+				ED82164A2E1DEF7C004A8E8A /* App2-Habits-Zarate */,
+				ED8216612E1DEF7E004A8E8A /* App2-Habits-ZarateTests */,
+				ED82166B2E1DEF7E004A8E8A /* App2-Habits-ZarateUITests */,
+				ED8216492E1DEF7C004A8E8A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		ED8216492E1DEF7C004A8E8A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				ED8216482E1DEF7C004A8E8A /* App2-Habits-Zarate.app */,
+				ED82165E2E1DEF7E004A8E8A /* App2-Habits-ZarateTests.xctest */,
+				ED8216682E1DEF7E004A8E8A /* App2-Habits-ZarateUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		ED8216472E1DEF7C004A8E8A /* App2-Habits-Zarate */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ED8216712E1DEF7E004A8E8A /* Build configuration list for PBXNativeTarget "App2-Habits-Zarate" */;
+			buildPhases = (
+				ED8216442E1DEF7C004A8E8A /* Sources */,
+				ED8216452E1DEF7C004A8E8A /* Frameworks */,
+				ED8216462E1DEF7C004A8E8A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				ED82164A2E1DEF7C004A8E8A /* App2-Habits-Zarate */,
+			);
+			name = "App2-Habits-Zarate";
+			packageProductDependencies = (
+			);
+			productName = "App2-Habits-Zarate";
+			productReference = ED8216482E1DEF7C004A8E8A /* App2-Habits-Zarate.app */;
+			productType = "com.apple.product-type.application";
+		};
+		ED82165D2E1DEF7E004A8E8A /* App2-Habits-ZarateTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ED8216762E1DEF7E004A8E8A /* Build configuration list for PBXNativeTarget "App2-Habits-ZarateTests" */;
+			buildPhases = (
+				ED82165A2E1DEF7E004A8E8A /* Sources */,
+				ED82165B2E1DEF7E004A8E8A /* Frameworks */,
+				ED82165C2E1DEF7E004A8E8A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				ED8216602E1DEF7E004A8E8A /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				ED8216612E1DEF7E004A8E8A /* App2-Habits-ZarateTests */,
+			);
+			name = "App2-Habits-ZarateTests";
+			packageProductDependencies = (
+			);
+			productName = "App2-Habits-ZarateTests";
+			productReference = ED82165E2E1DEF7E004A8E8A /* App2-Habits-ZarateTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		ED8216672E1DEF7E004A8E8A /* App2-Habits-ZarateUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ED8216792E1DEF7E004A8E8A /* Build configuration list for PBXNativeTarget "App2-Habits-ZarateUITests" */;
+			buildPhases = (
+				ED8216642E1DEF7E004A8E8A /* Sources */,
+				ED8216652E1DEF7E004A8E8A /* Frameworks */,
+				ED8216662E1DEF7E004A8E8A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				ED82166A2E1DEF7E004A8E8A /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				ED82166B2E1DEF7E004A8E8A /* App2-Habits-ZarateUITests */,
+			);
+			name = "App2-Habits-ZarateUITests";
+			packageProductDependencies = (
+			);
+			productName = "App2-Habits-ZarateUITests";
+			productReference = ED8216682E1DEF7E004A8E8A /* App2-Habits-ZarateUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		ED8216402E1DEF7C004A8E8A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					ED8216472E1DEF7C004A8E8A = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					ED82165D2E1DEF7E004A8E8A = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = ED8216472E1DEF7C004A8E8A;
+					};
+					ED8216672E1DEF7E004A8E8A = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = ED8216472E1DEF7C004A8E8A;
+					};
+				};
+			};
+			buildConfigurationList = ED8216432E1DEF7C004A8E8A /* Build configuration list for PBXProject "App2-Habits-Zarate" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = ED82163F2E1DEF7C004A8E8A;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = ED8216492E1DEF7C004A8E8A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				ED8216472E1DEF7C004A8E8A /* App2-Habits-Zarate */,
+				ED82165D2E1DEF7E004A8E8A /* App2-Habits-ZarateTests */,
+				ED8216672E1DEF7E004A8E8A /* App2-Habits-ZarateUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		ED8216462E1DEF7C004A8E8A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ED82165C2E1DEF7E004A8E8A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ED8216662E1DEF7E004A8E8A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		ED8216442E1DEF7C004A8E8A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ED82165A2E1DEF7E004A8E8A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ED8216642E1DEF7E004A8E8A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		ED8216602E1DEF7E004A8E8A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = ED8216472E1DEF7C004A8E8A /* App2-Habits-Zarate */;
+			targetProxy = ED82165F2E1DEF7E004A8E8A /* PBXContainerItemProxy */;
+		};
+		ED82166A2E1DEF7E004A8E8A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = ED8216472E1DEF7C004A8E8A /* App2-Habits-Zarate */;
+			targetProxy = ED8216692E1DEF7E004A8E8A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		ED8216722E1DEF7E004A8E8A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "App2-Habits-Zarate/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ACC.App2-Habits-Zarate";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		ED8216732E1DEF7E004A8E8A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "App2-Habits-Zarate/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ACC.App2-Habits-Zarate";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		ED8216742E1DEF7E004A8E8A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		ED8216752E1DEF7E004A8E8A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		ED8216772E1DEF7E004A8E8A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ACC.App2-Habits-ZarateTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/App2-Habits-Zarate.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/App2-Habits-Zarate";
+			};
+			name = Debug;
+		};
+		ED8216782E1DEF7E004A8E8A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ACC.App2-Habits-ZarateTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/App2-Habits-Zarate.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/App2-Habits-Zarate";
+			};
+			name = Release;
+		};
+		ED82167A2E1DEF7E004A8E8A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ACC.App2-Habits-ZarateUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "App2-Habits-Zarate";
+			};
+			name = Debug;
+		};
+		ED82167B2E1DEF7E004A8E8A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ACC.App2-Habits-ZarateUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "App2-Habits-Zarate";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		ED8216432E1DEF7C004A8E8A /* Build configuration list for PBXProject "App2-Habits-Zarate" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ED8216742E1DEF7E004A8E8A /* Debug */,
+				ED8216752E1DEF7E004A8E8A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		ED8216712E1DEF7E004A8E8A /* Build configuration list for PBXNativeTarget "App2-Habits-Zarate" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ED8216722E1DEF7E004A8E8A /* Debug */,
+				ED8216732E1DEF7E004A8E8A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		ED8216762E1DEF7E004A8E8A /* Build configuration list for PBXNativeTarget "App2-Habits-ZarateTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ED8216772E1DEF7E004A8E8A /* Debug */,
+				ED8216782E1DEF7E004A8E8A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		ED8216792E1DEF7E004A8E8A /* Build configuration list for PBXNativeTarget "App2-Habits-ZarateUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ED82167A2E1DEF7E004A8E8A /* Debug */,
+				ED82167B2E1DEF7E004A8E8A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = ED8216402E1DEF7C004A8E8A /* Project object */;
+}
